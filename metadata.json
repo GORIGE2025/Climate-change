@@ -1,0 +1,6 @@
+{
+  "name": "వాతావరణ రక్షకుడు - Climate Guardian",
+  "description": "An interactive block-based coding game for primary school children (Class 5 EVS Lesson 2) to learn programming concepts (sequence, loops, cause & effect) while understanding climate change.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
